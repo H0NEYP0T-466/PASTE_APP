@@ -1,3 +1,5 @@
+![PASTE APP project banner](docs/assets/banner.svg)
+
 # 📋 PASTE_APP
 
 <div align="center">
