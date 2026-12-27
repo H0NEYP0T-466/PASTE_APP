@@ -1,8 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="t d">
-<title id="t">PASTE_APP</title><desc id="d">A playful clipboard and browser-editor still life showing a code snippet saved into a local collection, search, edit, copy and delete controls.</desc>
-<rect width="1200" height="320" fill="#f6eee0"/><path d="M770 0H1200V320H690Z" fill="#cbdcef"/><g transform="translate(54 69) rotate(-6 166 100)"><rect x="0" y="0" width="326" height="228" rx="14" fill="#bc9c75"/><rect x="20" y="15" width="286" height="195" fill="#fffaf3"/><rect x="102" y="-17" width="122" height="38" rx="11" fill="#315f94"/><text x="45" y="63" font-family="monospace" font-size="21" font-weight="bold" fill="#315f94">SNIPPET</text><g stroke="#9eabae" stroke-width="6" stroke-linecap="round"><path d="M45 102h222M45 128h190M45 154h210M45 180h125"/></g><path d="M264 166l12 12 21-27" stroke="#398365" fill="none" stroke-width="5"/></g>
-<g transform="translate(788 26)"><rect width="367" height="270" rx="12" fill="#fff" stroke="#315f94" stroke-width="2"/><rect width="367" height="34" rx="12" fill="#e0eaf5"/><g><circle cx="19" cy="17" r="6" fill="#ff5f57"/><circle cx="38" cy="17" r="6" fill="#febc2e"/><circle cx="57" cy="17" r="6" fill="#2dc842"/></g><rect x="17" y="48" width="331" height="31" rx="6" fill="#f0f5fb" stroke="#a8b8c7"/><circle cx="33" cy="62" r="7" stroke="#315f94" fill="none" stroke-width="2"/><path d="M38 68l6 5" stroke="#315f94" stroke-width="2"/><text x="51" y="69" font-family="Arial" font-size="15" fill="#315f94">Search pastes</text>
-<g font-family="Arial" fill="#273e55" font-size="18"><text x="20" y="115" font-weight="bold">Saved snippets</text><text x="29" y="154">Code note</text><text x="29" y="203">Study notes</text><text x="29" y="252">Quick draft</text></g><g fill="none" stroke="#b4c5d4"><rect x="17" y="122" width="330" height="44" rx="6"/><rect x="17" y="171" width="330" height="44" rx="6"/><rect x="17" y="220" width="330" height="44" rx="6"/></g><g stroke="#315f94" stroke-width="2" fill="none"><rect x="268" y="137" width="14" height="15" rx="2"/><rect x="275" y="130" width="14" height="15" rx="2"/><path d="M300 145l14-14 7 7-14 14h-7zM332 134h10m-8 4v14h7v-14"/></g></g>
-<path d="M385 150C463 120 706 121 786 151" stroke="#315f94" stroke-width="3" fill="none" stroke-dasharray="6 7"/><path d="M772 140l14 11-15 8" stroke="#315f94" fill="none" stroke-width="3"/>
-<text x="590" y="101" text-anchor="middle" font-family="Arial,sans-serif" font-size="65" font-weight="bold" letter-spacing="-3" fill="#193e68">PASTE_APP</text><text x="590" y="182" text-anchor="middle" font-family="Georgia,serif" font-size="25" font-weight="bold" fill="#193e68">A place for every snippet.</text><text x="590" y="221" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#315f94">Create · Search · Edit · Copy</text><text x="590" y="257" text-anchor="middle" font-family="monospace" font-size="17" fill="#315f94">React · Redux · LocalStorage</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">PASTE_APP</title><desc id="desc">A beautiful stationery still life: a floating clipboard with a paper stack, curled corner and polished blue clip, inspired by organizing saved snippets.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2=".75"><stop stop-color="#edf2fa"/><stop offset=".52" stop-color="#dce7f5"/><stop offset="1" stop-color="#c1d1e8"/></linearGradient>
+<linearGradient id="board" x2=".4" y2="1"><stop stop-color="#8eafe4"/><stop offset=".5" stop-color="#447bc3"/><stop offset="1" stop-color="#2a4d8d"/></linearGradient>
+<linearGradient id="paper" x2=".7" y2="1"><stop stop-color="#ffffff"/><stop offset=".78" stop-color="#f6f7f5"/><stop offset="1" stop-color="#dce4ee"/></linearGradient>
+<linearGradient id="clip" x2="0" y2="1"><stop stop-color="#cce5ff"/><stop offset=".24" stop-color="#86b4e9"/><stop offset=".58" stop-color="#4778b9"/><stop offset="1" stop-color="#2b4f8b"/></linearGradient>
+</defs>
+<rect width="1200" height="320" rx="20" fill="url(#bg)"/><circle cx="939" cy="159" r="160" fill="#f5f8fd" opacity=".5"/>
+<g transform="translate(928 166) rotate(-13)">
+<ellipse cx="10" cy="126" rx="215" ry="30" fill="#3d5a80" opacity=".17"/>
+<rect x="-175" y="-131" width="330" height="253" rx="24" fill="#2a4e85" opacity=".25" transform="translate(10 9)"/>
+<rect x="-175" y="-137" width="330" height="253" rx="21" fill="url(#board)" stroke="#527cb8" stroke-width="2"/>
+<path d="M-148-119H128V93H-148Z" fill="#5877ac" opacity=".4" transform="translate(3 7)"/>
+<path d="M-143-119H130V93H-143Z" fill="#d9e4f1"/><path d="M-134-113H140V87H-134Z" fill="#f3f7fb" transform="rotate(3)"/>
+<path d="M-151-113H115L143-80V92H-151Z" fill="url(#paper)" stroke="#fff" stroke-width="1.5"/>
+<path d="M115-113V-80H143Z" fill="#cedae6"/><path d="M115-80L143-80 115-113Z" stroke="#b8c9db" fill="none" stroke-width="1"/>
+<rect x="-76" y="-152" width="147" height="41" rx="11" fill="#244976" opacity=".45" transform="translate(4 6)"/><rect x="-76" y="-152" width="147" height="41" rx="11" fill="url(#clip)" stroke="#b5d4f3" stroke-width="2"/><path d="M-65-142H60" stroke="#e4f1ff" stroke-width="3" stroke-linecap="round"/>
+<g stroke-linecap="round" stroke-width="7" fill="none"><path d="M-123-62H85" stroke="#588bc6"/><path d="M-123-29H108M-123-1H61M-123 27H111M-123 55H37" stroke="#b3c3d6"/></g>
+<g transform="translate(100 59)"><circle r="28" fill="#4d987c"/><path d="M-12-1L-3 11 15-11" fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/></g>
+</g>
+<g fill="#244c83"><text x="59" y="164" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="99" letter-spacing="-5">PASTE_APP</text><text x="67" y="219" font-family="Georgia,serif" font-size="34">A place for every snippet.</text></g><path d="M66 248H486" stroke="#7297c7" stroke-width="2"/>
 </svg>
