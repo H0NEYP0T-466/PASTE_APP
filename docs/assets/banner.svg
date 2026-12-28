@@ -1,23 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
-<title id="title">PASTE_APP</title><desc id="desc">A beautiful stationery still life: a floating clipboard with a paper stack, curled corner and polished blue clip, inspired by organizing saved snippets.</desc>
-<defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2=".75"><stop stop-color="#edf2fa"/><stop offset=".52" stop-color="#dce7f5"/><stop offset="1" stop-color="#c1d1e8"/></linearGradient>
-<linearGradient id="board" x2=".4" y2="1"><stop stop-color="#8eafe4"/><stop offset=".5" stop-color="#447bc3"/><stop offset="1" stop-color="#2a4d8d"/></linearGradient>
-<linearGradient id="paper" x2=".7" y2="1"><stop stop-color="#ffffff"/><stop offset=".78" stop-color="#f6f7f5"/><stop offset="1" stop-color="#dce4ee"/></linearGradient>
-<linearGradient id="clip" x2="0" y2="1"><stop stop-color="#cce5ff"/><stop offset=".24" stop-color="#86b4e9"/><stop offset=".58" stop-color="#4778b9"/><stop offset="1" stop-color="#2b4f8b"/></linearGradient>
-</defs>
-<rect width="1200" height="320" rx="20" fill="url(#bg)"/><circle cx="939" cy="159" r="160" fill="#f5f8fd" opacity=".5"/>
-<g transform="translate(928 166) rotate(-13)">
-<ellipse cx="10" cy="126" rx="215" ry="30" fill="#3d5a80" opacity=".17"/>
-<rect x="-175" y="-131" width="330" height="253" rx="24" fill="#2a4e85" opacity=".25" transform="translate(10 9)"/>
-<rect x="-175" y="-137" width="330" height="253" rx="21" fill="url(#board)" stroke="#527cb8" stroke-width="2"/>
-<path d="M-148-119H128V93H-148Z" fill="#5877ac" opacity=".4" transform="translate(3 7)"/>
-<path d="M-143-119H130V93H-143Z" fill="#d9e4f1"/><path d="M-134-113H140V87H-134Z" fill="#f3f7fb" transform="rotate(3)"/>
-<path d="M-151-113H115L143-80V92H-151Z" fill="url(#paper)" stroke="#fff" stroke-width="1.5"/>
-<path d="M115-113V-80H143Z" fill="#cedae6"/><path d="M115-80L143-80 115-113Z" stroke="#b8c9db" fill="none" stroke-width="1"/>
-<rect x="-76" y="-152" width="147" height="41" rx="11" fill="#244976" opacity=".45" transform="translate(4 6)"/><rect x="-76" y="-152" width="147" height="41" rx="11" fill="url(#clip)" stroke="#b5d4f3" stroke-width="2"/><path d="M-65-142H60" stroke="#e4f1ff" stroke-width="3" stroke-linecap="round"/>
-<g stroke-linecap="round" stroke-width="7" fill="none"><path d="M-123-62H85" stroke="#588bc6"/><path d="M-123-29H108M-123-1H61M-123 27H111M-123 55H37" stroke="#b3c3d6"/></g>
-<g transform="translate(100 59)"><circle r="28" fill="#4d987c"/><path d="M-12-1L-3 11 15-11" fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/></g>
-</g>
-<g fill="#244c83"><text x="59" y="164" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="99" letter-spacing="-5">PASTE_APP</text><text x="67" y="219" font-family="Georgia,serif" font-size="34">A place for every snippet.</text></g><path d="M66 248H486" stroke="#7297c7" stroke-width="2"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img">
+<title>PASTE_APP</title><desc>A clipboard holds a saved JavaScript snippet.</desc>
+<path fill="#182436" d="M0 0h1200v300H0z"/>
+<g font-family="monospace">
+<text x="55" y="146" font-size="96" font-weight="bold" fill="#fff">PASTE<tspan fill="#78e9d2">_APP</tspan></text>
+<text x="58" y="212" font-size="30" fill="#bbcce1">Save snippets in your browser</text>
+<rect x="679" y="45" width="458" height="226" rx="20" fill="#78e9d2"/>
+<rect x="698" y="64" width="420" height="187" rx="7" fill="#0d1624"/>
+<path fill="#a9bcd9" d="M811 78V40h70a28 24 0 0 1 54 0h70v38Z"/>
+<circle cx="908" cy="39" r="9" fill="#182436"/>
+<text x="723" y="134" font-size="27" fill="#a9bcd9">double.js</text>
+<text x="723" y="182" font-size="30" fill="#fff"><tspan fill="#ef98c3">const</tspan> double = x =&gt;</text>
+<text x="763" y="220" font-size="30" fill="#78e9d2">x * 2</text>
+</g></svg>
